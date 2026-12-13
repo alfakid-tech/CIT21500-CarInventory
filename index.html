@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Car Inventory</h1>
+        <p>View and manage your car collection</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Car Information</h2>
+
+            <label for="make">Make:</label>
+            <input type="text" id="make">
+
+            <label for="model">Model:</label>
+            <input type="text" id="model">
+
+            <label for="year">Year:</label>
+            <input type="number" id="year">
+
+            <label for="color">Color:</label>
+            <input type="text" id="color">
+
+            <label for="price">Price:</label>
+            <input type="number" id="price">
+
+            <button id="addCar">Add Car</button>
+            <button id="updateCar">Update Car</button>
+            <button id="clearFields">Clear</button>
+
+            <p id="status"></p>
+        </section>
+
+        <section>
+            <h2>Available Cars</h2>
+            <div id="carList"></div>
+        </section>
+
+        <section>
+            <h2>Car Details</h2>
+            <div id="carDetails">
+                Select a car to view its details.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>CIT 21500 - Final Project</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="cars.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
